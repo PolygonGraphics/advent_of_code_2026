@@ -25,5 +25,5 @@ with open("aoc2026/inputs/day2.txt", "r") as f:
     in_data = f.read()
     in_data = in_data.strip()
 
-print(calculate_distance(positions, in_data))
-print(calculate_distance(positions, sort_program(positions, in_data)))
+print("Part 1:", calculate_distance(positions, in_data))
+print("Part 2:", calculate_distance(positions, sort_program(positions, in_data)))
