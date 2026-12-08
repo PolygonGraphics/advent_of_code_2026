@@ -1,6 +1,5 @@
 import math
 
-parameters = {}
 with open("aoc2026/inputs/day8.txt", "r") as f:
     for line in f:
         key, value = line.split(":")
